@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INKMAP MAZE — Reveal 100% of the Map · 16 Mazes · Ink Trails · Timed Exit Runs</title>
+<style>
+  html,body{margin:0;padding:0;background:#e8dcc0;font-family:Georgia,'Times New Roman',serif;color:#2b2118}
+  #wrap{width:1280px;margin:0 auto;padding:10px 0}
+  canvas{display:block;background:#f6ecd2;border:3px solid #6b4f2a;border-radius:10px;box-shadow:0 6px 24px rgba(80,55,20,.35)}
+  #hint{text-align:center;font-size:15px;margin-top:8px;color:#5a4630}
+  b{color:#8a2f1d}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="cv" width="1280" height="800"></canvas>
+  <div id="hint"><b>WASD / Arrow keys</b> move &nbsp;·&nbsp; <b>Click</b> a corridor to walk there &nbsp;·&nbsp; <b>H</b> hint path &nbsp;·&nbsp; <b>B</b> ink burst &nbsp;·&nbsp; <b>R</b> restart maze &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; Ink every corridor, beat par, reach the <b>EXIT</b> beacon.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
